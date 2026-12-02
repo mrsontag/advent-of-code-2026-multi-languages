@@ -1,0 +1,1 @@
+Example input goes here (committed). Put your personal puzzle input in input.txt (git-ignored).
