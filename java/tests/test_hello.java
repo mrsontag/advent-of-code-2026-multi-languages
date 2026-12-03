@@ -1,4 +1,5 @@
 // The class name matches the file name, as in the other languages.
+
 public class test_hello {
     static String greeting() {
         return "Hello World!";
