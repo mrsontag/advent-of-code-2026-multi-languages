@@ -1,0 +1,86 @@
+# One service per language. Run with: docker compose run --rm java
+services:
+  java:
+    build: ./java
+    image: aoc2026-java
+    volumes:
+      - ./java:/app
+
+  csharp:
+    build: ./csharp
+    image: aoc2026-csharp
+    volumes:
+      - ./csharp:/app
+
+  cpp:
+    build: ./cpp
+    image: aoc2026-cpp
+    volumes:
+      - ./cpp:/app
+
+  go:
+    build: ./go
+    image: aoc2026-go
+    volumes:
+      - ./go:/app
+
+  rust:
+    build: ./rust
+    image: aoc2026-rust
+    volumes:
+      - ./rust:/app
+      - cargo-registry:/usr/local/cargo/registry
+
+  php:
+    build: ./php
+    image: aoc2026-php
+    volumes:
+      - ./php:/app
+
+  ruby:
+    build: ./ruby
+    image: aoc2026-ruby
+    volumes:
+      - ./ruby:/app
+
+  kotlin:
+    build: ./kotlin
+    image: aoc2026-kotlin
+    volumes:
+      - ./kotlin:/app
+      - gradle-cache:/root/.gradle
+
+  swift:
+    build: ./swift
+    image: aoc2026-swift
+    volumes:
+      - ./swift:/app
+
+  scala:
+    build: ./scala
+    image: aoc2026-scala
+    volumes:
+      - ./scala:/app
+      - sbt-cache:/root/.sbt
+      - coursier-cache:/root/.cache/coursier
+      - ivy-cache:/root/.ivy2
+
+  dart:
+    build: ./dart
+    image: aoc2026-dart
+    volumes:
+      - ./dart:/app
+
+  lua:
+    build: ./lua
+    image: aoc2026-lua
+    volumes:
+      - ./lua:/app
+
+# Caches so Gradle/sbt/Cargo dependencies aren't re-downloaded on every run
+volumes:
+  cargo-registry:
+  gradle-cache:
+  sbt-cache:
+  coursier-cache:
+  ivy-cache:

@@ -1,0 +1,19 @@
+# Personal puzzle inputs (AoC asks that these not be redistributed)
+input.txt
+
+# Build output
+bin/
+obj/
+target/
+build/
+.gradle/
+.kotlin/
+.bsp/
+.metals/
+.bloop/
+project/target/
+project/project/
+.dart_tool/
+.build/
+*.class
+.DS_Store

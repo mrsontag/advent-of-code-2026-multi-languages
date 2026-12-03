@@ -1,0 +1,26 @@
+{
+  "folders": [{ "path": "." }],
+  "extensions": {
+    "recommendations": [
+      "vscjava.vscode-java-pack",
+      "ms-dotnettools.csdevkit",
+      "ms-vscode.cpptools",
+      "golang.go",
+      "rust-lang.rust-analyzer",
+      "bmewburn.vscode-intelephense-client",
+      "Shopify.ruby-lsp",
+      "fwcd.kotlin",
+      "swiftlang.swift-vscode",
+      "scalameta.metals",
+      "Dart-Code.dart-code",
+      "sumneko.lua",
+      "ms-azuretools.vscode-docker"
+    ]
+  },
+  "settings": {
+    "files.exclude": {
+      "**/bin": true,
+      "**/obj": true
+    }
+  }
+}
